@@ -19,7 +19,7 @@ describe('aesDecryptGCM', () => {
 
 	it('rejects a tampered ciphertext', () => {
 		const sealed = Buffer.from(aesEncryptGCM(Buffer.from('hello'), key, iv, aad))
-		sealed[0] ^= 1
+		sealed[0] = (sealed[0] ?? 0) ^ 1
 		expect(() => aesDecryptGCM(sealed, key, iv, aad)).toThrow()
 	})
 })
