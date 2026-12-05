@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **ЗАМОРОЖЕНО (06.12.2026) — Baileys 7.0.2 + наші виправлення.** Цей форк (`BenkiNew/Baileys-benkinew`) більше не зливає upstream: 7.1.0 перевів Baileys на pnpm-моно-репо з Rust-ядром (`packages/baileys`, `packages/core`, `packages/libsignal`), тож гілка `maintained` не може йти за ним злиттям. Стан, що працює в проді: тег `frozen-7.0.2-benkinew` (1208d99a7d = upstream v7.0.2 + `authTagLength` у AES-GCM, звільнення сховища транзакцій при закритті сокета, ws-перервання апгрейду без 101). Гілка `candidates` (тег `frozen-candidates-7.0.2-benkinew`) додає ще #2911/#2922/#2926 для standby. Наступні оновлення — з npm (exact-версія), а потрібні наші виправлення — як `patch-package` у wrapper. Форк лишається архівом і майданчиком для PR в upstream.
+
 <h1 align='center'><img alt="Baileys logo" src="https://raw.githubusercontent.com/WhiskeySockets/Baileys/refs/heads/master/Media/logo.png" height="75"/></h1>
 
 <div align='center'>Baileys is a WebSockets-based TypeScript library for interacting with the WhatsApp Web API.</div>
